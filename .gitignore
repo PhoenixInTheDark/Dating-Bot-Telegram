@@ -1,0 +1,6 @@
+dating.sqlite3
+venv
+app/__pycache__
+aiogram_layer/__pycache__
+aiogram_layer/.env
+aiogram_layer/handlers/__pycache__
